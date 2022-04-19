@@ -1,5 +1,5 @@
 # ASK
-## Analyze Stock 모의주식/감성분석
+## Analyze Stock 모의주식/감성분석앱
 A mock investment app
 using sentiment analysis & 
 crawling of financial statements
