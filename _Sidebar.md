@@ -5,7 +5,7 @@
 * [Server](https://github.com/Sojeong-Kim0915/wiki/wiki/Server)
 
 ### API
-* [Mok investing API](https://github.com/Sojeong-Kim0915/wiki/wiki/API1)
+* [Mock investing API](https://github.com/Sojeong-Kim0915/wiki/wiki/API1)
 * [Crawling API](https://github.com/Sojeong-Kim0915/wiki/wiki/API2)
 
 ### Marketing
