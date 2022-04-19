@@ -12,8 +12,9 @@ crawling of financial statements</h3>
 <img src="https://img.shields.io/badge/firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white">
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white">
 ...
-
-
+</p>
+<br>
+<p align=center>
 ✔ APP Demo ✔
 <br>
 <img width="173" alt="20220419_150201" src="https://user-images.githubusercontent.com/70928408/163936529-008657f6-4961-446d-af66-54db2c9ae06f.png">
