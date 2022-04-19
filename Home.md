@@ -4,6 +4,7 @@ A mock investment app
 using sentiment analysis & 
 crawling of financial statements
 
+<p align=center>
 🛠 Tech Stack 🛠
 <br>
 <img src="https://img.shields.io/badge/Python-3766AB?style=flat-square&logo=Python&logoColor=white">
@@ -18,5 +19,4 @@ crawling of financial statements
 <img width="173" alt="20220419_150201" src="https://user-images.githubusercontent.com/70928408/163936529-008657f6-4961-446d-af66-54db2c9ae06f.png">
 <img width="173" alt="20220419_150045" src="https://user-images.githubusercontent.com/70928408/163936496-151f7af7-acc7-46ac-a5b9-a5d338d221be.png">
 <img width="181" alt="20220419_150108" src="https://user-images.githubusercontent.com/70928408/163936519-f4768af9-c99f-4f22-a981-2ca98477ef4e.png">
-
-
+</p>
