@@ -1,10 +1,10 @@
 ![header](https://capsule-render.vercel.app/api?type=slice&color=gradient&height=160&section=header&text=Hi!%20This%20is%20"ASK"&fontAlign=50&fontAlignY=70&fontSize=90&fontColor=000000)
-<p align=center>## ASK - Analyze Stock 모의주식/감성분석앱
-A mock investment app
+<h2 align=center> ASK - Analyze Stock 모의주식/감성분석앱</h2>
+<h3 align=center>A mock investment app
 using sentiment analysis & 
-crawling of financial statements
+crawling of financial statements</h3>
 
-
+<p align=center>
 🛠 Tech Stack 🛠
 <br>
 <img src="https://img.shields.io/badge/Python-3766AB?style=flat-square&logo=Python&logoColor=white">
