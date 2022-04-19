@@ -10,3 +10,9 @@ crawling of financial statements
 <img src="https://img.shields.io/badge/java-007396?style=flat-square&logo=java&logoColor=white"> 
 <img src="https://img.shields.io/badge/firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white">
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white">
+
+
+<img width="173" alt="20220419_150045" src="https://user-images.githubusercontent.com/70928408/163936496-151f7af7-acc7-46ac-a5b9-a5d338d221be.png">
+<img width="173" alt="20220419_150108" src="https://user-images.githubusercontent.com/70928408/163936519-f4768af9-c99f-4f22-a981-2ca98477ef4e.png">
+<img width="173" alt="20220419_150201" src="https://user-images.githubusercontent.com/70928408/163936529-008657f6-4961-446d-af66-54db2c9ae06f.png">
+
