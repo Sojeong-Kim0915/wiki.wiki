@@ -1,12 +1,12 @@
 ###Skill
-*[Modeling](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/Modeling)
-*[Crwaling](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/Crawling)
-*[Application](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/Application)
-*[Server](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/Server)
+*[Modeling](https://github.com/Sojeong-Kim0915/wiki/wiki/Modeling)
+*[Crwaling](https://github.com/Sojeong-Kim0915/wiki/wiki/Crawling)
+*[Application](https://github.com/Sojeong-Kim0915/wiki/wiki/Application)
+*[Server](https://github.com/Sojeong-Kim0915/wiki/wiki/Server)
 
 ###API
-*[모의투자API](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/API1)
-*[크롤링API](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/API2)
+*[모의투자API](https://github.com/Sojeong-Kim0915/wiki/wiki/API1)
+*[크롤링API](https://github.com/Sojeong-Kim0915/wiki/wiki/API2)
 
 ###Marketing
-*[Marketing](https://github.com/DW-K/A.S.K.-AnalysisStock-/wiki/Marketing)
+*[Marketing](https://github.com/Sojeong-Kim0915/wiki/wiki/Marketing)
